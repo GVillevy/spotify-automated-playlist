@@ -1,5 +1,0 @@
-{
-    "CLIENT_ID" : "f1eb670f11ae4f08bae35daa3f863546",
-    "CLIENT_SECRET" :"8566846749cf4552aad12c084ea4002e",
-    "REDIRECT_URI" : "http://localhost:8888/callback"
-}
