@@ -4,6 +4,7 @@ import webbrowser
 from http.server import HTTPServer, BaseHTTPRequestHandler
 import base64
 import json
+import os
 
 access_token = None
 refresh_token = None
@@ -11,9 +12,10 @@ refresh_token = None
 with open("./config.json", "r") as f:
     config = json.load(f)
 
-CLIENT_ID = config["CLIENT_ID"]
-REDIRECT_URI = config["REDIRECT_URI"]
-CLIENT_SECRET = config["CLIENT_SECRET"]
+CLIENT_ID = os.environ["CLIENT_ID"]
+CLIENT_SECRET = os.environ["CLIENT_SECRET"]
+
+REDIRECT_URI = "http://localhost:8888/callback"
 
 SCOPE = (
     'user-read-playback-state '
